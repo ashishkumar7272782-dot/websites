@@ -38,6 +38,8 @@ The Shizuku app will direct the user to run a process (Shizuku service process) 
 
 1. When the app process starts, the Shizuku service process sends the binder to the app process.
 2. The app interacts with the Shizuku service through the binder, and the Shizuku service process interacts with the system server through the binder.
+![Uploading 16204.jpg…]()
+<img width="1840" height="4096" alt="16148" src="https://github.com/user-attachments/assets/1158523e-99dd-428e-a065-95f755c36448" />
 
 The advantages of Shizuku are:
 
